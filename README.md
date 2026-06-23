@@ -19,4 +19,4 @@ Challenges Encountered
 Managing audio preprocessing and transcription quality.
 Setting up API endpoints and deployment workflows.
 Containerizing the application with Docker.
-Configuring cloud deployment and testing on Hugging Face.
+Configuring cloud deployment and testing on Hugging Face
